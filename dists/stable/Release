@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Tue, 01 Dec 2026 17:05:52 +0000
+Description: rustbb, the bulletin board
+Label: RustBB
+Origin: RustBB
+Suite: stable
+MD5Sum:
+ dfe1e423921055fab42ddd79b8cbbca6             3495 main/binary-amd64/Packages
+ 8dcf9cf886ee5fc6582c624e4ef04c2d             1198 main/binary-amd64/Packages.gz
+ 7cf3bc876569227dbe8caa4c418f0773             3495 main/binary-arm64/Packages
+ b3392ba9a01b3067bba94ecfdb5da3c8             1195 main/binary-arm64/Packages.gz
+SHA1:
+ c9a1149c7c32b7ae5b19435c5b72df8898f1198c             3495 main/binary-amd64/Packages
+ b4f1183bdf2fee6d29aebb0a157d214ed7502a10             1198 main/binary-amd64/Packages.gz
+ 603bca546b57bac0e390b3e0081255f073a061bb             3495 main/binary-arm64/Packages
+ bf579d8495eef2e9b2604400dc71421a3cad85cf             1195 main/binary-arm64/Packages.gz
+SHA256:
+ aaca84517083432f897684b512303ba0cf0099a9744a7cb1abe33d648e5f31f0             3495 main/binary-amd64/Packages
+ 7bcbf5ada5f27d7c8b9cf5a1dd3243c982e7ccb6af3e36cde1c7ca19ed288dd9             1198 main/binary-amd64/Packages.gz
+ a49a0ae009d6339bfa48432179779d3110f3be91e8aba02f9a5d0bf12175ced8             3495 main/binary-arm64/Packages
+ 78e5253cc877cdfba2f2cc5f25084452ac8fbbbf162a82538869152d0d0d2dfe             1195 main/binary-arm64/Packages.gz
+SHA512:
+ b8c4c574b14b54313ae0ae7a5a9dcc0aef03c84057760bb86534e620c84438d563c4758d4852ef0cfe1801e5d940d446e5baf59984723da5cd40706f43c75b09             3495 main/binary-amd64/Packages
+ c7e6852b8abaa427389751bf4c2f8b467a6f9ba98c777bcdf8f8ec855271d4b8311f75fb60112d47fec6caef37d5718f5476cbcc6530dfd2c56e38d5961d89ac             1198 main/binary-amd64/Packages.gz
+ 2927448da45bd30dbbcb9d4d34bbd5c33d751942244e44c4adf0783d9ef8ef152c242850e4735b7c16d0aa3d2edba63048d767eacfbe40f40de0d9e43873d3cf             3495 main/binary-arm64/Packages
+ 7fcbab5f893bc44f2389caaf0daa162b1b5689a785e5952c9daaa0da3f1799a1704491db63d1141d89fab55f5f172d1b813fbb0c6766c05ed67f66e0bfbdab9b             1195 main/binary-arm64/Packages.gz
