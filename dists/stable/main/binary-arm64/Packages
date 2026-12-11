@@ -1,0 +1,75 @@
+Package: rustbb
+Architecture: arm64
+Version: 0.10.0
+Priority: optional
+Section: web
+Maintainer: RustBB <2877080+ofkindness@users.noreply.github.com>
+Installed-Size: 16116
+Suggests: xenia-server
+Filename: pool/main/r/rustbb/rustbb_0.10.0_arm64.deb
+Size: 5380964
+MD5sum: 4f783d76f1a0cc6ea2acd59d40d5650e
+SHA1: 11ebc69af5f8553c52967dd347e88b3b6f62f667
+SHA256: 20222f93aef45f1606bfe15dc80622953f5766b2f333269670979b1023e8f349
+SHA512: 3cea8377aa98c9659cfbc6ca6a19c2e2839ab32b276422ec56087fdf4bb9b64a4505ea7d3cb9e91be5177019083f4e8360d6ee872bb664b15bdf84bdb52b94cc
+Homepage: https://rustbb.github.io
+Description: lightweight bulletin board in one executable
+ RustBB is a forum: categories, topics and posts in Markdown, sign-in with
+ Telegram, OpenID Connect, GitHub or passkeys, moderation, search, feeds
+ and bot notifications, in one static binary with an SQLite database.
+ .
+ This package installs it as a systemd service, rustbb, which runs as a
+ dynamic user with its database in /var/lib/rustbb. It is not started:
+ set up the forum in /etc/rustbb/env, then systemctl enable --now rustbb.
+ A web server in front, such as Xenia (xenia-server), serves it over HTTPS.
+
+Package: rustbb
+Architecture: arm64
+Version: 0.10.1
+Priority: optional
+Section: web
+Maintainer: RustBB <2877080+ofkindness@users.noreply.github.com>
+Installed-Size: 16124
+Suggests: xenia-server
+Filename: pool/main/r/rustbb/rustbb_0.10.1_arm64.deb
+Size: 5382656
+MD5sum: 7110c6fb6bea4c3fdf30fb9e220d2752
+SHA1: d0fed317bcbe699574ad34821095e20a105891db
+SHA256: 851463753483a16957f5fb927efbaae92ac7706f7290d85e6c280d1d8d6b61a9
+SHA512: 7cfb88456c7055b2518a4325dac134d93850d897849d0fffc440afa90bdeccf95a5be12c356f4f10305609aeddedd88ebac9dd0e451905acd9fb33f0aff84334
+Homepage: https://rustbb.github.io
+Description: lightweight bulletin board in one executable
+ RustBB is a forum: categories, topics and posts in Markdown, sign-in with
+ Telegram, OpenID Connect, GitHub or passkeys, moderation, search, feeds
+ and bot notifications, in one static binary with an SQLite database.
+ .
+ This package installs it as a systemd service, rustbb, which runs as a
+ dynamic user with its database in /var/lib/rustbb. It is not started:
+ set up the forum in /etc/rustbb/env, then systemctl enable --now rustbb.
+ A web server in front, such as Xenia (xenia-server), serves it over HTTPS.
+
+Package: rustbb
+Architecture: arm64
+Version: 0.9.2
+Priority: optional
+Section: web
+Maintainer: RustBB <2877080+ofkindness@users.noreply.github.com>
+Installed-Size: 12632
+Suggests: xenia-server
+Filename: pool/main/r/rustbb/rustbb_0.9.2_arm64.deb
+Size: 4297120
+MD5sum: 76b6f74c1d88ba991e739dd30a191834
+SHA1: ea15c4b2a8f571bc2bcb247c670193b2b8331517
+SHA256: 9c458bcd195e19ab024d5f4da041b1911113624d4f2f336bf686be0432f8bd5a
+SHA512: 55d713372ea096b8fc3ff25b3243ec6eed114e89c7a5f9508cd75714d697b47cda1b012ec107074ddc8f66e68eb755eab0a708f6fb7f9b4aa7aad0ac9acdfdd0
+Homepage: https://rustbb.github.io
+Description: lightweight bulletin board in one executable
+ RustBB is a forum: categories, topics and posts in Markdown, sign-in with
+ Telegram, OpenID Connect, GitHub or passkeys, moderation, search, feeds
+ and bot notifications, in one static binary with an SQLite database.
+ .
+ This package installs it as a systemd service, rustbb, which runs as a
+ dynamic user with its database in /var/lib/rustbb. It is not started:
+ set up the forum in /etc/rustbb/env, then systemctl enable --now rustbb.
+ A web server in front, such as Xenia (xenia-server), serves it over HTTPS.
+
